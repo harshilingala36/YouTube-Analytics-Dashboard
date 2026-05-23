@@ -15,17 +15,17 @@ Insight generation and business recommendations
 
 # Key objectives of the project:
 
-Analyze YouTube channel performance
-Identify audience engagement patterns
-Track video performance and growth trends
-Build interactive dashboards for reporting
+Analyze YouTube channel performance,
+Identify audience engagement patterns,
+Track video performance and growth trends,
+Build interactive dashboards for reporting,
 Demonstrate real-world data analytics workflows
 
 # Skills demonstrated:
 
-Python
-Pandas & NumPy
-Data Visualization
-Dashboard Development
-Exploratory Data Analysis
+Python,
+Pandas & NumPy,
+Data Visualization,
+Dashboard Development,
+Exploratory Data Analysis,
 Business Intelligence & Storytelling
